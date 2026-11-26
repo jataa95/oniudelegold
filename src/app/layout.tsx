@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bodoni_Moda, Geist } from "next/font/google";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const display = Bodoni_Moda({
   variable: "--font-display",
@@ -31,7 +32,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`}>
-      <body>{children}</body>
+      <body>{children}
+        <OjdznCredit from="oniudelegold" />
+      </body>
     </html>
   );
 }
